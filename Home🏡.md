@@ -23,6 +23,8 @@ _Deze opdracht is done als:_
 
 ## Ontwerpen ✏️
 
+* link naar Wireframe deeltaak
+
 ## Bouwen 🛠
 
 ## Integreren ⚙

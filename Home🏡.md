@@ -13,22 +13,30 @@ _Lerend vermogen: Student maakt aangeboden materie eigen en gebruikt dit bij lee
 <br>
 _Deze opdracht is done als:_
 
- _...Je hebt een interactie gecodeerd en het eindresultaat gedocumenteerd in de Readme_<br>
- _...Je hebt een code/design review gedaan, issues aangemaakt en de feedback verwerkt_<br>
- _...Je hebt een user test gedaan en de test gedocumenteerd in de wiki_
+ _...Je hebt een interactie gecodeerd✔ en het eindresultaat gedocumenteerd in de Readme_<br> -> het is niet mooi maar het is een begin.
+ _✔Je hebt een code/design review gedaan, issues aangemaakt en de feedback verwerkt_<br> -> issues nog niet opgelost maar wel mee bezig
+ _...Je hebt een user test gedaan en de test gedocumenteerd in de wiki_ -> User test gemist door griep (wil ik wel graag meer over leren!)
 
 ***
 
 ## Analyseren 🔍
 
+Uitleg JS les. Bronnen gecheckt.
+
 ## Ontwerpen ✏️
 
-* link naar Wireframe deeltaak
+[Deeltaak Wireframe](https://github.com/TessaViergever/fix-the-flow-wireflow-sprint-5) 
 
 ## Bouwen 🛠
 
+
+
 ## Integreren ⚙
+
+Commits gedaan
 
 ## Testen 🩺
 
+- zelf in browser gecheckt + inspector
+- user test 
 

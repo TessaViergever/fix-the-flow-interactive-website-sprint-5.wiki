@@ -29,7 +29,7 @@ Uitleg JS les. Bronnen gecheckt.
 
 ## Bouwen 🛠
 
-
+html en css
 
 ## Integreren ⚙
 
@@ -38,5 +38,5 @@ Commits gedaan
 ## Testen 🩺
 
 - zelf in browser gecheckt + inspector
-- user test 
+- user test -> gemist want ziek
 
